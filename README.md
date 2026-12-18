@@ -22,7 +22,7 @@ A freelance hiring portal built with **HTML, CSS, JavaScript, PHP (mysqli), and 
 
 ## 📸 Project Screenshots
 
-### Homepage
+### 1. Homepage
 ![Homepage](screenshots/homepage.png)
 
 ### Login Page
