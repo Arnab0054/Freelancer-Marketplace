@@ -18,6 +18,12 @@ A simple freelance hiring portal built with **HTML, CSS, JavaScript, PHP (mysqli
 - CSRF protection, XSS-safe output (`htmlspecialchars` via `clean()`), prepared statements everywhere
 - Responsive UI (mobile hamburger menu, responsive grids)
 
+## 📸 Project Preview
+
+### Homepage
+
+![Freelancer Marketplace Homepage](screenshots/homepage.png)
+
 ## Folder structure
 ```
 freelancer-marketplace/
