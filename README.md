@@ -30,7 +30,7 @@ A simple freelance hiring portal built with **HTML, CSS, JavaScript, PHP (mysqli
 ![Register](screenshots/register.png)
 
 ### User Dashboard
-![Dashboard](screenshots/dashboard.png)
+![User Dashboard](screenshots/dashboard.png)
 
 ### Admin Dashboard
 ![Admin Dashboard](screenshots/admin-dashboard.png)
