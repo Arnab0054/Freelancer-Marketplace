@@ -37,6 +37,9 @@ A freelance hiring portal built with **HTML, CSS, JavaScript, PHP (mysqli), and 
 ### Admin Dashboard
 ![Admin Dashboard](screenshots/admin-dashboard.png)
 
+### Admin - Manage Jobs
+![Admin Manage Jobs](screenshots/admin-manage-jobs.png)
+
 ### Admin Profile
 ![Admin Profile](screenshots/admin-profile.png)
 
