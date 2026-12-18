@@ -1,0 +1,46 @@
+
+# =========================
+# Sensitive configuration
+# =========================
+/config/db.php
+.env
+.env.*
+
+# Admin setup script
+/setup_admin.php
+
+# =========================
+# User uploaded files
+# =========================
+/uploads/profile/*
+!/uploads/profile/.gitkeep
+
+/uploads/portfolio/*
+!/uploads/portfolio/.gitkeep
+
+# =========================
+# Logs and temporary files
+# =========================
+*.log
+*.tmp
+*.bak
+
+# =========================
+# IDE settings
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Operating system files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Cache files
+# =========================
+__pycache__/
+*.pyc
+.cache/
