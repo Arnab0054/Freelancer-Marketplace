@@ -40,6 +40,9 @@ A freelance hiring portal built with **HTML, CSS, JavaScript, PHP (mysqli), and 
 ### Admin Profile
 ![Admin Profile](screenshots/admin-profile.png)
 
+### Browse Jobs
+![Browse Jobs](screenshots/browse-jobs.png)
+
 ## 📁 Folder Structure
 
 ```text
