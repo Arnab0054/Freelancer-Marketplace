@@ -32,6 +32,9 @@ A simple freelance hiring portal built with **HTML, CSS, JavaScript, PHP (mysqli
 ### User Dashboard
 ![Dashboard](screenshots/dashboard.png)
 
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
 ## Folder structure
 ```
 freelancer-marketplace/
